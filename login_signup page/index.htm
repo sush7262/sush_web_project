@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="animate.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="container">
+        <div id="page">
+            <div id="login" class="animate__animated animate__flipInY">
+                <h1 align="center">Login</h1>
+                <form id="login_frm" autocomplete="off"> <!--autocomplete off se form me sujjestion dena band kar dega-->
+                    <input type="email" id="login_email" placeholder="Emial Id" required>
+                    <small id="email_login_war"> <i class="fas fa-exclamation-triangle"></i> user not found !</small>
+                    <input type="text" placeholder="Password" id="login_password" required>
+                    <small id="password_login_war"> <i class="fas fa-exclamation-triangle"></i> Wrong password</small>
+                    <button type="submit" id="login_btn">Login</button>
+                </form>
+                <p>Don't have an account? <span id="signup_link">Sign up</span></p>
+            </div>
+            <div id="signup" class="animate__animated animate__flipInY">
+                <h1 align="center">Sign up</h1>
+                <form id="signup_frm" autocomplete="off"> <!--autocomplete off se form me sujjestion dena band kar dega-->
+                    <input type="text" id="name" placeholder="Name" required>
+                    <input type="text" placeholder="phone No" id="phone" required>
+                    <input type="email" placeholder="Email id" id="email" required>
+                    <small id="email_notice"> <i class="fas fa-exclamation-triangle"></i> Email id already exist.</small>
+                    <input type="password" placeholder="password" id="password" required>
+                    <button type="submit" id="signup_btn">Sign up</button>
+                </form>
+                <p>Do you have an account? <span id="login_link">Log in</span></p>
+
+
+            </div>
+        </div>
+    </div>
+    <!-- start external javascript page  -->
+     <script src="index.js"></script>
+     <script src="login_signup.js" ></script>
+    <!--end of external java script code-->
+
+
+    
+</body>
+</html>

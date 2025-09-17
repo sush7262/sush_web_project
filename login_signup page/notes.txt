@@ -1,0 +1,23 @@
+bhai external JS ki file body me link karte hai hai , head me nhi.
+
+client side me data kaha store kar sakte---- session storage,local storage,cookies,cache
+server side me data kaha store kar sakte -----database,cookies,session storage
+
+
+ab jo  signup form se jo data aayega use kahi na kahi store karana padega , kyu ki badme isi data se ham login ka acess denge.
+ham prefer karte hai ki signup form ka data server ke database me store kare kyu ye permanant store hota hai, client side ke 
+local storage bhi parmanant hota hai but agar user ne history delete kar dii to local storage bhi delete ho jata hai. isiliye
+database is secured option to store signup data.
+------    ab server me se  data acess karne ke liye hame internet ki jarurat padegi kyu ki server to user se kaafi dur hoga.jab hame koi offline 
+application banani ho to hum signup data client side ke local storage me store karenge jis ke karan login karte samay hame internet ki jarurat na pade.
+for online application ham data database me store karayenge.
+
+abhi hame server side ki langwage nhi aati to ham abhi local storage me hi data store karange.
+
+
+
+alert(localStorage.length)     ye  kitne key hai local storageme wo batayega
+localStorage.key(2)          ye 2nd indexing yani 3rd number ki key return karega
+
+
+

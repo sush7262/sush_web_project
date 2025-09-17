@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#container{
+    width: 100%;
+    height: 100vh;   /* jitni hamri screen ki height utni height, 100 % to kar nhi sakte*/
+    display: flex; /* is ke karan container jo bhi hoga uski alignment kar sakenge.(page ko center me lana hai )*/
+    justify-content: center;
+    align-items: center;    /* bina display-flex ke justify-content and align item nhi lagta*/
+
+
+    /* hame background color me single color nhi cahiye , combination of color chaiye isko gradient effect bolte hai .
+    gradient effect CSS3 ki madat bana sakte hai , ya phir ek wesite hai UIGRADENT iske uper gradient bane huye hai ham yaha se 
+    direct code copy kar sakte hai , wo code dalne ke bad wo gradient ka color lag jayega background par */
+
+    /*  background: #7F00FF;  
+        background: -webkit-linear-gradient(to right, #E100FF, #7F00FF);
+        background: linear-gradient(to right, #E100FF, #7F00FF); */
+    
+    /* but jo gradient hamne choose kiya wo bahot dark hai usko light karne ke liye css3gradient.io pe jake us gradenit ka hex code dalke
+    gradient ko light kar sakte hai , waha pe naya code milega light gradient ka use apne code me dal do
+    kar sakte hai  */
+
+background: #7F00FF;
+background: linear-gradient(90deg,rgba(127, 0, 255, 0.38) 0%, rgba(225, 0, 255, 0.38) 100%);
+   
+
+}
+#page{
+    width: 300px;
+    height: auto;
+    background-color: white;
+    box-shadow: 0px 0px 10px #ccc; 
+    border-radius: 15px;
+    padding: 50px 25px;  /* top bootom se 50 and and left-right se 25px */
+}
+#login h1,#signup h1{
+    /* uper ka matlab hai id =login ke andar jo h1 element hai wo select*/
+    font-family: "Ubuntu", sans-serif;
+}
+#login_email,#login_password,#name,#phone,#email,#password{
+    border: none;
+    padding: 10px;
+    padding-left: 3px;  /* left me 3px padding jayegi , 10 px left kaam nhi karegi */
+    border-bottom: 1px solid #ccc;
+    width: 100%;
+    margin-top: 20px;
+    font-size: 16px;
+     font-family: "Ubuntu", sans-serif;
+     outline: none;  /* border and outline alag alag hai , click karne baad jo box aata hai wo outline hai*/
+     color: #727272;
+}
+#login_frm{
+    margin-top: 30px;
+
+}
+#signup_frm{
+    margin-top: 10px;
+}
+#login_btn,#signup_btn{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    font-size: 16px;
+    background: #7F00FF;  
+    background: -webkit-linear-gradient(to right, #E100FF, #7F00FF);
+    background: linear-gradient(to right, #E100FF, #7F00FF); 
+    color: white;
+    font-family: "Ubuntu", sans-serif;
+    outline: none;
+    cursor: pointer;
+    margin-top: 30px; 
+    
+}
+#login p,#signup p {
+     font-family: "Ubuntu", sans-serif;
+     margin-top: 20px;
+     font-size: 14px;
+     text-align: center;
+
+}
+#login span,#signup span{
+    color: blue;
+    cursor: pointer;
+}
+#signup{
+     display: none; 
+}
+#email_notice,#password_login_war,#email_login_war{
+    font-family: "Ubuntu", sans-serif;
+    color: red;
+    margin-top: 3px;
+    display: none;
+
+}
